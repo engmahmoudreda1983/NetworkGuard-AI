@@ -32,6 +32,7 @@ or one Excel form per equipment, or one Excel file for the whole network) and dr
   values are missing the page opens them in tables to fill and save right there, or to download as Excel, fill and upload.
 - **Fault study from files**: the fault's own records, event lists and relay settings are read with the FaultGuard engine inside NetworkGuard
   (no export needed); incidents analysed in FaultGuard in the same platform session can be picked from a list.
+- **Transformer settings files**: Easergy / MiCOM P63x differential settings (.x3v) give the transformer rating and voltages.
 - **Values from a table**: a CSV or Excel list (for example all the reactors with their MVAr) is matched to the equipment by name and
   applied in one step.
 - **Earthing points**: earthed-star units with a delta winding that are not drawn as transformers (HVDC converter transformers YNd,
